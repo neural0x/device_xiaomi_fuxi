@@ -6,7 +6,7 @@
 
 # Inherit common AOSP configurations
 $(call inherit-product, build/make/target/product/full_base_telephony.mk)
-$(call inherit-product, build/make/target/product/core_64_bit.mk)
+$(call inherit-product, build/make/target/product/core_64_bit_only.mk)
 
 # Inherit device-specific configurations
 $(call inherit-product, device/xiaomi/fuxi/device.mk)
@@ -20,7 +20,7 @@ PRODUCT_BRAND := Xiaomi
 PRODUCT_MODEL := 2211133C
 PRODUCT_MANUFACTURER := Xiaomi
 
-BUILD_FINGERPRINT := Xiaomi/fuxi/fuxi:16/BP4A.250812.002/OS3.0.2.0.WMCCNXM:user/release-keys
+BUILD_FINGERPRINT := Xiaomi/fuxi/fuxi:16/BP2A.250605.031.A3/OS3.0.307.0.WMCCNXM:user/release-keys
 
 # MistOS 
 MISTOS_MAINTAINER := 🔻Neural0x🔻
